@@ -1,0 +1,6 @@
+You: hi
+ChatBot: Hello there! How can I help you today?
+You: time
+ChatBot: The current time is Thu Oct 30 22:14:29 IST 2025
+You: bye
+ChatBot: Goodbye! Have a great day! 👋
